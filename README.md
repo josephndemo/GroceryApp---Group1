@@ -16,7 +16,7 @@ Promotional banner
 
 Fetches products from JSON Server
 
-Displays responsive product grid
+Displays a responsive product grid
 
 Add to Cart functionality
 
@@ -28,7 +28,7 @@ Update quantities
 
 Remove items
 
-Real-time grand total calculation
+Real-time total calculation
 
 Persistent cart using backend API
 
